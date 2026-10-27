@@ -51,8 +51,8 @@ INSTALLATION
    .doorstop_version...). Si Windows demande de fusionner ou remplacer, acceptez.
 3. Lancez le jeu normalement. Le premier lancement prend quelques secondes de plus.
 
-Tous les textes sont traduits. Signalez les coquilles sur GitHub :
-https://github.com/McS0upape/DateEverything-FR-Traduction/issues
+Tous les textes sont traduits. Signalez les coquilles sur la page Nexus Mods (onglets Posts ou Bugs) :
+https://www.nexusmods.com/dateeverything/mods/27
 
 STEAM DECK / LINUX (Proton)
 Dans les propriétés du jeu sur Steam, options de lancement :

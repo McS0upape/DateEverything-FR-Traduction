@@ -23,7 +23,7 @@ Pour les fans qui vont utiliser cette traduction : n'hésitez pas à faire remon
 | Date-A-Dex, fins, épilogue | ✅ traduits |
 | Dialogues de tous les personnages | ✅ traduits, jeux de mots repris à part |
 
-La traduction est une **première passe faite par IA** (Claude), avec des fiches de voix par personnage, un glossaire commun et une passe dédiée aux jeux de mots. Elle n'a **pas encore été relue entièrement par des humains** : attendez-vous à des maladresses, et n'hésitez pas à les signaler (onglet *Issues*).
+La traduction est une **première passe faite par IA** (Claude), avec des fiches de voix par personnage, un glossaire commun et une passe dédiée aux jeux de mots. Elle n'a **pas encore été relue entièrement par des humains** : attendez-vous à des maladresses, et n'hésitez pas à les signaler (page Nexus Mods (https://www.nexusmods.com/dateeverything/mods/27), onglets *Posts* ou *Bugs*).
 
 Pour l'avancement exact, fichier par fichier : `python tools/work.py status`.
 
