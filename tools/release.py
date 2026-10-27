@@ -51,7 +51,8 @@ INSTALLATION
    .doorstop_version...). Si Windows demande de fusionner ou remplacer, acceptez.
 3. Lancez le jeu normalement. Le premier lancement prend quelques secondes de plus.
 
-Les textes pas encore traduits restent en anglais.
+Tous les textes sont traduits. Signalez les coquilles sur GitHub :
+https://github.com/McS0upape/DateEverything-FR-Traduction/issues
 
 STEAM DECK / LINUX (Proton)
 Dans les propriétés du jeu sur Steam, options de lancement :

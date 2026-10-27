@@ -15,17 +15,15 @@ Pour les fans qui vont utiliser cette traduction : n'hésitez pas à faire remon
 
 ## État d'avancement
 
-**~94 % des textes traduits** (environ 942 000 mots sur 1 000 000), au 15 octobre 2026.
+**100 % des textes traduits** (environ 1 000 000 de mots), au 27 octobre 2026 — version 1.0.
 
 | Partie | État |
 |---|---|
 | Interface, tutoriels, menus | ✅ traduits |
 | Date-A-Dex, fins, épilogue | ✅ traduits |
-| Dialogues : la grande majorité des personnages | ✅ traduits, jeux de mots repris à part |
-| benhwa_sextoys, connie_console, vaughn_mousetrap | 🟡 en cours (37 à 51 %) |
-| penelope_stationery, mikey_micro, monique_money, lux_lamp, koa_couch et quelques autres | ⬜ pas encore commencés |
+| Dialogues de tous les personnages | ✅ traduits, jeux de mots repris à part |
 
-Les textes pas encore traduits s'affichent en anglais, le jeu reste jouable. La traduction est une **première passe faite par IA** (Claude), avec des fiches de voix par personnage, un glossaire commun et une passe dédiée aux jeux de mots. Elle n'a **pas encore été relue entièrement par des humains** : attendez-vous à des maladresses, et n'hésitez pas à les signaler (onglet *Issues*).
+La traduction est une **première passe faite par IA** (Claude), avec des fiches de voix par personnage, un glossaire commun et une passe dédiée aux jeux de mots. Elle n'a **pas encore été relue entièrement par des humains** : attendez-vous à des maladresses, et n'hésitez pas à les signaler (onglet *Issues*).
 
 Pour l'avancement exact, fichier par fichier : `python tools/work.py status`.
 
