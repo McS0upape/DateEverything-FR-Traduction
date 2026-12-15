@@ -17,7 +17,7 @@ namespace DateEverythingFR
     public class Plugin : BaseUnityPlugin
     {
         public const string Guid = "fr.communaute.dateeverything.traduction";
-        public const string Version = "0.1.0";
+        public const string Version = "1.0.1";
 
         internal static ManualLogSource Log;
         internal static TranslationData Data;
