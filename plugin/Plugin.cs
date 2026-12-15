@@ -105,20 +105,26 @@ namespace DateEverythingFR
         }
     }
 
-    /// <summary>Pronoms du joueur : 1 = il, 2 = elle, autre = iel.</summary>
-    [HarmonyPatch(typeof(Save.SaveData), nameof(Save.SaveData.SetPlayerPronounsInk))]
+    /// <summary>
+    /// Pronoms du joueur : on suit la variable Ink « pronoun1 » ("he" / "she" / "they").
+    /// Toute écriture passe par VariablesState.SetGlobal, qu'elle vienne du C# (création du
+    /// personnage, chargement de sauvegarde) ou du script lui-même (menu utilitaire de Skylar).
+    /// </summary>
+    [HarmonyPatch(typeof(VariablesState), nameof(VariablesState.SetGlobal))]
     internal static class PronounsPatch
     {
-        private static void Postfix(Save.SaveData __instance)
+        private static void Postfix(string variableName, Ink.Runtime.Object value)
         {
+            if (variableName != "pronoun1") return;
             try
             {
-                int pronouns = Traverse.Create(__instance).Field("PlayerData").Field("Pronouns").GetValue<int>();
-                var g = pronouns == 1 ? InkTranslator.Gender.Masculine
-                      : pronouns == 2 ? InkTranslator.Gender.Feminine
+                var s = (value as Value)?.valueObject as string;
+                var g = s == "he" ? InkTranslator.Gender.Masculine
+                      : s == "she" ? InkTranslator.Gender.Feminine
                       : InkTranslator.Gender.Neutral;
+                if (g == InkTranslator.CurrentGender) return;
                 InkTranslator.SetGender(g);
-                Plugin.Log.LogInfo($"Accords du joueur : {g}");
+                Plugin.Log.LogInfo($"Accords du joueur : {g} (pronoun1 = {s})");
             }
             catch (Exception e)
             {
